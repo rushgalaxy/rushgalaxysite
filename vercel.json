@@ -1,0 +1,10 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/training",
+      "destination": "/ai-training-london",
+      "permanent": false
+    }
+  ]
+}
